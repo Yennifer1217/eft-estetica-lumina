@@ -1,0 +1,7 @@
+Propuesta de caso: Centro de Estética Lumina
+Lumina es un centro de estética que atiende tratamientos faciales y servicios capilares. Hoy registra en una planilla los servicios que ingresan a atención, lo que provoca cobros poco claros, códigos duplicados y pérdida de información. Necesita una aplicación de escritorio para registrar los servicios en atención, conocer su estado y calcular el precio estimado de cada servicio.
+•	Elemento principal y tipos (C1): servicio estético, con profesional o box asignado, duración en minutos (20 a 180) y precio base (mayor a $0). Tratamiento facial: tipo de piel (seca, grasa, mixta o sensible) y cantidad de pasos (1 a 6). Servicio capilar: tipo de cabello (liso, ondulado, rizado o afro) y aplica tintura (sí o no).
+•	Valor calculado (C2): precio estimado del servicio. Tratamiento facial: precio base más $4.000 por cada paso adicional sobre 2 pasos, y $3.000 extra si el tipo de piel es sensible; servicio capilar: precio base más $12.000 si aplica tintura, y $5.000 extra si el cabello es rizado o afro.
+•	Entidad relacionada (C4): cliente, con RUT, nombre completo y teléfono de 9 dígitos. Un cliente puede tener varios servicios estéticos.
+•	Identificador (C5): código de atención. Tres letras y tres dígitos (EST101) o dos letras y cuatro dígitos (ES1012).
+•	Estado (C6): Agendada, En atención, Completada y Cancelada, en ese orden.
